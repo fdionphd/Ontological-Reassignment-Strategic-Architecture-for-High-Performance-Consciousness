@@ -3,7 +3,7 @@
 **Date:** October 2023  
 **Sector:** Cognitive Science & Human Capital Development  
 **Classification:** Executive Briefing  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
 
 ---
 ## Executive Summary
@@ -127,4 +127,4 @@ Ontological Reassignment represents a fundamental shift in human capital optimiz
 ---
 
 **TUOS Press Citation**
-F. Dion, Ph.D. (2023). *Ontological Reassignment: Strategic Architecture for High-Performance Consciousness*. TUOS Press. https://doi.org/10.5281/zenodo.18398701
+Dion Fryson, Ph.D. (2023). *Ontological Reassignment: Strategic Architecture for High-Performance Consciousness*. TUOS Press. https://doi.org/10.5281/zenodo.18398701
